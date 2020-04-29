@@ -1,5 +1,16 @@
 # Data Export V2 API
 
+## Authentication
+
+API access is controlled via Basic Authentication. Your [API key](https://help.fullstory.com/hc/en-us/articles/360020624834) must be included in an `Authorization` HTTP request header:
+
+```
+headers: {
+  Authorization: `Basic ${apiKey}`,
+  'Content-Type': 'application/json'
+}
+```
+
 ## POST /segments/v1/exports
 
 ### Request fields
