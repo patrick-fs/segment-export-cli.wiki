@@ -15,6 +15,8 @@ headers: {
 
 ## POST /segments/v1/exports
 
+Kick off a segment export job.
+
 ### Request fields
 
 #### segement_id (string)
@@ -44,4 +46,14 @@ time_range: {
 
 #### operation_id (string)
 
-The Id of the backend job that performing the segment export.
+The Id of the backend job that performs the segment export. Used by `/operations/v1/${operation_id}` to get the completion status of the export job.
+
+## GET /operations/v1/${operation_id}
+
+Retrieve the status of a segment export job.
+
+### Request parameters
+
+#### operation_id (string)
+
+The Id of the backend job that performs the segment export. Returned in the `POST /segments/v1/exports` response.
