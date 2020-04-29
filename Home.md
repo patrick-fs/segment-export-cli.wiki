@@ -57,3 +57,24 @@ Retrieve the status of a segment export job.
 #### operation_id (string)
 
 The Id of the backend job that performs the segment export. Returned in the `POST /segments/v1/exports` response.
+
+### Response fields
+
+#### state (string)
+
+The current state of the export job.
+
+#### estimatePctComplete (int)
+
+Estimated completion of the export job
+
+#### results (object)
+
+The search export result Id and expiration date
+
+```
+results: {
+ searchExportId: string,
+ expires: string
+}
+```
