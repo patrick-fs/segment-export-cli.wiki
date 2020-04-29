@@ -78,3 +78,7 @@ results: {
  expires: string
 }
 ```
+
+## GET /search/v1/exports/${exportId}/results
+
+Retrieve a URL to download a data file in the format specified in `POST /segments/v1/exports`. This URL expires after a set amount of time.
