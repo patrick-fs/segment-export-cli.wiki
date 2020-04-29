@@ -2,6 +2,8 @@
 
 This API is available to FullStory customers participating in a private beta of the new Data Export API. If you are interested in participating in the beta, please email support@fullstory.com.
 
+The `segex` CLI tool is built on this API.
+
 ## Authorization
 
 API access is controlled via Basic Authorization. Your [API key](https://help.fullstory.com/hc/en-us/articles/360020624834) must be included in an `Authorization` HTTP request header:
