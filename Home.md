@@ -79,6 +79,22 @@ results: {
 }
 ```
 
-## GET /search/v1/exports/${exportId}/results
+## GET /search/v1/exports/${searchExportId}/results
 
 Retrieve a URL to download a data file in the format specified in `POST /segments/v1/exports`. This URL expires after a set amount of time.
+
+### Request parameters
+
+#### searchExportId (string)
+
+The `searchExportId` returned from the `GET /operations/v1/${operation_id}` response.
+
+### Response fields
+
+#### location (string)
+
+The URL path to download the export data file
+
+#### expires (string)
+
+The expiration date for the `location` URL. Once expired, the file is no longer available at `location`
