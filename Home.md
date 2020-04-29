@@ -33,7 +33,7 @@ Allowed values are `FORMAT_NDJSON` and `FORMAT_CSV`
 
 #### time_range (object)
 
-The `time_range` object has two fields: `start` and `end`:
+The `time_range` object has two fields: `start` and `end` formatted as RFC 3339 timestamps.
 
 ```
 time_range: {
