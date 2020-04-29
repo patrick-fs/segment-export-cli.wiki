@@ -93,7 +93,7 @@ The `searchExportId` returned from the `GET /operations/v1/${operation_id}` resp
 
 #### location (string)
 
-The URL path to download the export data file. The file is a compressed (`*.gz`) file formatted as specified in `OST /segments/v1/exports`.
+The URL path to download the export data file. The file is a compressed (`*.gz`) file formatted as specified in `POST /segments/v1/exports`. It will need to be uncompressed to be read.
 
 #### expires (string)
 
