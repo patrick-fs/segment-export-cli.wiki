@@ -97,4 +97,4 @@ The URL path to download the export data file. The file is a compressed (`*.gz`)
 
 #### expires (string)
 
-The expiration date for the `location` URL. Once expired, the file is no longer available at `location`
+The expiration date for the `location` URL. Once expired, the file is no longer available at `location`.
