@@ -4,6 +4,8 @@ This API is available to FullStory customers participating in a private beta of 
 
 The `segex` CLI tool is built on this API.
 
+The data dictionary for event export is on the current API docs site: https://developer.fullstory.com/get-data-export
+
 ## Authorization
 
 API access is controlled via Basic Authorization. Your [API key](https://help.fullstory.com/hc/en-us/articles/360020624834) must be included in an `Authorization` HTTP request header:
